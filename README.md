@@ -26,24 +26,6 @@
 I’m a Full Stack Developer focused on building **scalable, maintainable, production-grade web applications**.
 
 
-# 🧠 Engineering Mindset
-
-```javascript
-const engineer = {
-  name: "Rajashekhar N",
-  location: "India",
-  role: "Full Stack Developer",
-  strengths: [
-    "System Design Thinking",
-    "Clean Code & Architecture",
-    "API Design",
-    "Authentication & Security",
-    "Performance Optimization"
-  ],
-  focus: "Building reliable, scalable web platforms",
-};
-```
-
 ---
 
 
