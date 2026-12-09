@@ -46,34 +46,16 @@ const engineer = {
 
 ---
 
+
 # 🛠 Tech Stack
 
-## Languages
-- Java
-
-## Frontend
-- React 18
-- Next.js (App Router)
-- Tailwind CSS
-
-## Backend
-- Node.js
-- Express.js
-- REST APIs
-- GraphQL
-- JWT Authentication
-- Role-Based Access Control
-
-## Databases
-- Supabase (PostgreSQL)
-- MongoDB
-- MySQL
-
-## DevOps & Tooling
-- Git & GitHub
-- GitHub Actions (CI/CD)
-- Docker
-- Vercel
+| Category | Technologies |
+|---|---|
+| **Languages** | Java |
+| **Frontend** | React 18, Next.js (App Router), Tailwind CSS |
+| **Backend** | Node.js, Express.js, REST APIs, GraphQL, JWT Authentication, Role-Based Access Control (RBAC) |
+| **Databases** | Supabase (PostgreSQL), MongoDB, MySQL |
+| **DevOps & Tooling** | Git, GitHub, GitHub Actions (CI/CD), Docker, Vercel |
 
 ---
 
