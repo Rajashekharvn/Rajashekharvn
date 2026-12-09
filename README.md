@@ -71,19 +71,6 @@ https://github.com/Rajashekharvn/Portfolio
 
 ---
 
-# 🧭 Philosophy
-
-> "Code is not just written — it is designed."
-
-I believe great software is:
-- Simple
-- Predictable
-- Testable
-- Scalable
-- Secure
-
----
-
 <div align="center">
 
 ### ⭐ If you find my work useful, consider giving a star.
